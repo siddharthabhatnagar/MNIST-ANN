@@ -9,8 +9,8 @@ This project implements an Artificial Neural Network (ANN) using TensorFlow/Kera
 
 ## Screenshots
 <p align="center">
-  <img src="MNIST-ANN/Screenshot%202026-05-01%20151650.png" width="45%" />
-  <img src="MNIST-ANN/Screenshot%202026-05-01%20151712.png" width="45%" />
+  <img src="Screenshot%202026-05-01%20151650.png" width="45%" />
+  <img src="Screenshot%202026-05-01%20151712.png" width="45%" />
 </p>
 
 ## Prerequisites
