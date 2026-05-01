@@ -7,6 +7,12 @@ This project implements an Artificial Neural Network (ANN) using TensorFlow/Kera
 - **High Accuracy**: Achieves ~95-97% accuracy on the test set.
 - **Interactive GUI**: A Tkinter-based canvas to draw digits and get instant predictions.
 
+## Screenshots
+<p align="center">
+  <img src="MNIST-ANN/Screenshot%202026-05-01%20151650.png" width="45%" />
+  <img src="MNIST-ANN/Screenshot%202026-05-01%20151712.png" width="45%" />
+</p>
+
 ## Prerequisites
 Ensure you have the following Python libraries installed:
 ```bash
